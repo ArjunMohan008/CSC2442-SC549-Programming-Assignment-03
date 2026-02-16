@@ -1,0 +1,9 @@
+# SC549 Cricket Player Detection Dataset
+# Generated automatically
+
+path: /media/arjun/New Volume/02 - Arjun/SC549 202425 Programming Assignment 03/dataset
+train: images/train
+val: images/val
+
+nc: 3
+names: ['wicketkeeper', 'batsman', 'player']
